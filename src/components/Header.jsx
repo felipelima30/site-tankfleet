@@ -5,7 +5,9 @@ function Header() {
     <header className="header">
       <div className="brand">
         <img src={logo} alt="TankFleet" />
-        <h1>TANK<span>FLEET</span></h1>
+        <h1>
+          TANK<span>FLEET</span>
+        </h1>
       </div>
 
       <nav className="menu">
@@ -16,7 +18,12 @@ function Header() {
         <a href="#contato">Contato</a>
       </nav>
 
-      <a className="demo-btn" href="#contato">
+      <a
+        className="demo-btn"
+        href="https://wa.me/5554999797889?text=Olá! Gostaria de conhecer o TankFleet e agendar uma demonstração."
+        target="_blank"
+        rel="noreferrer"
+      >
         Solicitar Demonstração →
       </a>
     </header>
