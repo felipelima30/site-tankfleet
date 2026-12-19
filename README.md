@@ -1,16 +1,77 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<h1 align="center">⛽ TankFleet — Site Institucional</h1>
 
-Currently, two official plugins are available:
+<p align="center">
+  Landing page comercial para um sistema de gestão de combustível e abastecimento empresarial.
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</p>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌐 Site oficial
 
-## Expanding the ESLint configuration
+Acesse: [www.tankfleet.com.br](https://www.tankfleet.com.br/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📋 Sobre o projeto
+
+Site institucional desenvolvido para apresentar o TankFleet ERP, uma solução tecnológica voltada à gestão de combustível, frotas e abastecimento interno de empresas.
+
+O projeto tem como objetivo apresentar o produto, seus benefícios e facilitar o contato comercial com potenciais clientes.
+
+## 🚀 Características
+
+- Apresentação comercial do produto
+- Interface web desenvolvida em React
+- Integração de contato via WhatsApp
+- Domínio personalizado
+- Hospedagem em nuvem pela Vercel
+
+## 🛠️ Tecnologias utilizadas
+
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Git e GitHub
+- Vercel
+
+## 💻 Executando localmente
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+## 📌 Status do projeto
+
+🟢 Publicado e disponível online.
+
+## 👨‍💻 Desenvolvedor
+
+**Luis Felipe Lima**
+
+Desenvolvedor Full Stack Júnior
+
+[LinkedIn](https://www.linkedin.com/in/luis-felipe-lima-dev/) |
+[GitHub](https://github.com/felipelima30)
+
+---
+
+<p align="center">
+  TankFleet — Tecnologia aplicada à gestão de combustível.
+</p>
